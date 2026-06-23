@@ -27,9 +27,11 @@ export default function Finale() {
         variants={fadeUp}
         className="max-w-3xl text-[9vw] font-semibold leading-[0.95] tracking-tight text-white sm:text-[5.5vw]"
       >
-        Seu próximo
+        Alguns procuram imóveis.
         <br />
-        capítulo começa aqui.
+        Outros encontram o
+        <br />
+        lugar certo.
       </motion.h2>
       <motion.p
         initial="hidden"
@@ -38,8 +40,8 @@ export default function Finale() {
         variants={fadeUp}
         className="mt-6 max-w-md text-sm font-light text-white/50 sm:text-base"
       >
-        As luzes da cidade convergem para um único ponto. O seu. Agende uma
-        visita e viva a experiência por completo.
+        A cidade escurece. Milhares de luzes se acendem e convergem para um
+        único ponto. O seu.
       </motion.p>
 
       <motion.div
@@ -49,7 +51,7 @@ export default function Finale() {
         variants={fadeUp}
         className="mt-12"
       >
-        <MagneticButton>Agendar visita</MagneticButton>
+        <MagneticButton>Agendar visita exclusiva</MagneticButton>
       </motion.div>
 
       <p className="absolute bottom-8 text-[10px] uppercase tracking-[0.3em] text-white/30">

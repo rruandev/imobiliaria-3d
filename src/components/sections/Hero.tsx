@@ -31,17 +31,18 @@ export default function Hero() {
         style={{ y: titleY, opacity }}
         className="pointer-events-none select-none text-center text-[10vw] font-semibold leading-[0.95] tracking-tight text-white sm:text-[6.5vw]"
       >
-        O futuro do
+        O endereço muda.
         <br />
-        seu endereço.
+        A vida acompanha.
       </motion.h1>
 
       <motion.p
         style={{ y: subY, opacity }}
         className="mt-8 max-w-xl text-center text-base font-light text-white/60 sm:text-lg"
       >
-        O imóvel não é apresentado. Ele é revelado. Role para caminhar por um
-        universo arquitetônico vivo, onde luz, espaço e desejo se encontram.
+        O imóvel não é apresentado. Ele é revelado. Role para sobrevoar uma
+        cidade viva e mergulhar em um ecossistema construído para a sua
+        próxima história.
       </motion.p>
 
       <motion.div
